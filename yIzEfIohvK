@@ -1,0 +1,15 @@
+import random
+
+# Generate a list of 10 random numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Filter out even numbers from the list
+even_numbers = [num for num in random_numbers if num % 2 == 0]
+
+# Calculate the sum of all the numbers in the list
+sum_of_numbers = sum(random_numbers)
+
+# Print the results
+print("Random numbers:", random_numbers)
+print("Even numbers:", even_numbers)
+print("Sum of all numbers:", sum_of_numbers)
